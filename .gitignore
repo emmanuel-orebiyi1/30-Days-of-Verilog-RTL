@@ -1,0 +1,30 @@
+
+# Simulation outputs
+*.vcd
+*.vvp
+*.fst
+*.ghw
+*.out
+*.log
+
+# Verilator generated files
+obj_dir/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Build outputs
+build/
+dist/
+*.o
+*.a
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
